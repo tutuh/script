@@ -81,10 +81,6 @@ DOMAIN,hm.baidu.com
 DOMAIN,hmma.baidu.com
 DOMAIN,mobads-logs.baidu.com
 
-# > CNZZ (站长统计)
-DOMAIN-SUFFIX,cnzz.com
-DOMAIN-SUFFIX,cnzzlink.com
-
 # > Daum/Kakao
 DOMAIN,track.tiara.daum.net
 DOMAIN,track.tiara.kakao.com
